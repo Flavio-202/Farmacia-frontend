@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 
 function Navbar() {
     return (
@@ -11,9 +12,14 @@ function Navbar() {
                     </div> 
                 </div>
 
-                <div className="flex container text-lg text-white">
-                        Listar categorias
-                        Cadastrar categorias
+                <div className="flex container text-white gap-4">
+                    
+                        <Link to='/categorias/cadastrar' className="text-1xl font-bold">Cadastrar categoria</Link>
+
+                        <Link to='/categorias' className="text-1xl font-bold">Listar categorias</Link>
+
+                        <Link to='/' className="text-1xl font-bold">Home</Link>
+
                 </div>
             </div>
         </>
